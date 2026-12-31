@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sensationgatoradmire.github.io/diScORDZApreT/sitemap.xml
